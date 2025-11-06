@@ -1,0 +1,46 @@
+{
+  "name": "limitless-poc",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "migrate": "tsx src/server/scripts/migrate.ts",
+    "seed": "tsx src/server/scripts/seed.ts"
+  },
+  "dependencies": {
+    "argon2": "^0.31.2",
+    "better-sqlite3": "^9.1.1",
+    "clsx": "^2.1.1",
+    "date-fns": "^3.6.0",
+    "ethers": "^6.10.0",
+    "iron-session": "^8.0.1",
+    "lucide-react": "^0.374.0",
+    "next": "14.2.5",
+    "openapi-fetch": "^0.9.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "uuid": "^9.0.1",
+    "viem": "^2.9.5",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^20.12.7",
+    "@types/react": "^18.2.33",
+    "@types/react-dom": "^18.2.14",
+    "autoprefixer": "^10.4.16",
+    "drizzle-kit": "^0.20.13",
+    "drizzle-orm": "^0.30.8",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "14.2.5",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.4",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.5"
+  }
+}
